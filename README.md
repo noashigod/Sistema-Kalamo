@@ -34,3 +34,6 @@ El Brief es el documento inicial que sirve como un **propuesta** del proyecto. C
 El ERS es el documento técnico detallado que enumera todos los requisitos no funcionales segun el ISO/IEC 25010 que el sistema debe cumplir. También comtempla 4 diagramas de actividades del 1er sprint 🧱.
 
 * **Link del ERS:** [Ver ERS del Proyecto](https://docs.google.com/document/d/1YV4H9ogkCfLIWVYeN-o6wKTyLoiXrdCCDZnCFFugDls/edit?usp=sharing)
+
+* **Link del DAS:** [Ver DAS del Proyecto](https://docs.google.com/document/d/1UUbcHmCpGaP3kQCIre12Mj0bQt4kSG1n5_powLJ6Lic/edit?usp=sharing)
+* 
